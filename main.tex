@@ -1,0 +1,202 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage[T1]{fontenc}
+
+% 1. MARGINS (0.3 inch)
+\usepackage[margin=0.27in]{geometry}
+
+\usepackage{newtxtext,newtxmath}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% 2. SECTION FORMATTING
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+% CHANGED: 
+% 1. \vspace{0pt}: Increased from -4pt to add space BETWEEN job entries.
+% 2. \\[-2pt]: Added negative space inside the table to TIGHTEN Title vs. Tech Stack.
+\newcommand{\resumeSubheading}[4]{
+  \vspace{0pt}\item
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\[-2pt]
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.99\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.05in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+% --- RULE 1: STANDARD SPACING (For Experience & Projects) ---
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, label=$\bullet$]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% --- RULE 2: TIGHT SPACING (For Achievements Only) ---
+\newcommand{\resumeAchievementListStart}{\begin{itemize}[leftmargin=0.15in, label=$\bullet$, itemsep=-3pt, topsep=0pt, partopsep=0pt]}
+\newcommand{\resumeAchievementListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Piyush Ranjan Singh} \\ \vspace{2pt}
+    \small +91-8969075112 $|$ \href{mailto:piyush.singh1315@gmail.com}{{piyush.singh1315@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/DarthInVader5}{{LinkedIn}} $|$
+    \href{https://github.com/Darth-InVader15}{{GitHub}} $|$
+    \href{https://leetcode.com/Darth-InVader15}{{Leetcode}} $|$
+    \href{https://darthweb.web.app/}{Portfolio}
+\end{center}
+\vspace{-8mm}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{National Institute of Technology, Kurukshetra}{2021 -- 2025}
+{Bachelor of Technology (\textit{Electrical and Electronics Engineering})}{8.3 CGPA}
+\resumeSubHeadingListEnd
+\vspace{-4mm}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\textbf{{Software Engineer (AM - 1) | EY Parthenon}}}{June 2025 -- Present}          
+{Python, Flask, TypeScript, React, Redis, PostgreSQL, MS Azure, OpenAI}{}
+\resumeItemListStart
+\resumeItem{Developed and deployed a \textbf{Contract Automation Platform} for clients using \textbf{TypeScript (React)} and \textbf{Python (Flask)}, reducing manual document workflows by \textbf{90\%}. Containerized microservices using \textbf{Docker} and managed deployments on \textbf{Azure} to ensure high availability. Designed a \textbf{custom document signing microservice}, decoupling dependency on third-party vendors like DocuSign.}
+\resumeItem{Engineered an end-to-end \textbf{Data Visualization Pipeline} automating the ETL process from Qualtrics to PowerPoint. Utilized \textbf{Pandas} for complex data manipulation and integrated \textbf{OpenAI's API} to build a generative AI engine. Optimised the ETL algorithms using \textbf{NumPy vectorization} techniques, reducing data processing runtime by 60\% compared to legacy iterative methods.}
+\resumeItem{Revamped the legacy \textbf{Internal Admin Dashboard} used by operations teams. Diagnosed API bottlenecks and implemented a \textbf{Redis caching strategy} for frequently accessed endpoints, reducing average query latency by \textbf{65\% (300ms to <100ms)}.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\textbf{{Software Engineering Internship | ChamakSaathi (Early-Stage Startup)}}}{June 2024 -- August 2024}
+{JavaScript, MERN Stack, AWS, Redux, Redis, OpenAI}{}
+\resumeItemListStart
+\resumeItem{Engineered the core web architecture using the \textbf{MERN Stack}, implementing \textbf{Redux} for global state management. Optimized frontend rendering performance by \textbf{35\%} through code-splitting and lazy loading, while securing the backend with \textbf{JWT-based authentication} and stateless session management.}
+\resumeItem{Developed a \textbf{GenAI-powered Chatbot Microservice} on \textbf{AWS EC2}, integrating the \textbf{OpenAI API} to provide real-time, context-aware user recommendations. Designed the API to handle concurrent user sessions, reducing response latency by caching frequent queries in \textbf{Redis}.} 
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Development Project Intern | NIT Kurukshetra}{January 2024 -- June 2024}
+{JavaScript, MERN Stack, Redux, Python, Scrapy}{}
+\resumeItemListStart
+\resumeItem{Architected a scalable \textbf{Campus E-commerce Marketplace} using the \textbf{MERN Stack} and \textbf{Redux}, featuring vendor dashboards and simulated payments; integrated a \textbf{Scrapy pipeline} to scrape and aggregate external product data for competitive pricing analysis.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Languages}: Python, C++, JavaScript, TypeScript, SQL \\
+        \textbf{Frameworks \& Tools}: React.js, Next.js, Node.js, Express, FastAPI, Flask, MongoDB, Redis, Docker, Git \\
+        \textbf{Cloud \& DevOps}: MS Azure, AWS (EC2, S3), GitHub Actions \\
+        \textbf{Coursework}: Data Structures \& Algorithms, DBMS, Operating Systems, Computer Networks, OOPs, Soft Computing, Optimization Theory
+    }}
+\end{itemize}
+\vspace{-5mm}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\href{https://github.com/Darth-InVader15/Sam}{\textbf{\textit{Sam}: Local AI Companion} $|$ \emph{FastAPI, Llama 3 (Ollama), TypeScript, Kokoro-TTS, SQLite}}}
+{\footnotesize \href{https://github.com/Darth-InVader15/Sam}{\text{View Project}}}
+\resumeItemListStart
+    \resumeItem{Developed a private \textbf{Local LLM Orchestrator} using \textbf{FastAPI} for backend, implementing Server-Sent Events (SSE) to parallelize text generation and \textbf{Kokoro-82M} audio synthesis, reducing interaction latency by \textbf{40\%}.}
+    \resumeItem{Designed a Dynamic Context Engine that injects role-specific system prompts into Llama 3 to switch personas (e.g., Therapist, Friend), utilizing \textbf{SQLite} for offline, persistent memory management.}
+\resumeItemListEnd
+\vspace{-1.4mm}
+
+\resumeProjectHeading
+{\href{https://github.com/Darth-InVader15/ai_dj_cara/tree/feature/voice-based-on-mood}{\textbf{AI DJ for YouTube Music}} $|$ \emph{TypeScript, Chrome-TTS, Google Gemini API}}
+{\footnotesize \href{https://github.com/Darth-InVader15/ai_dj_cara/tree/feature/voice-based-on-mood}{\text{View Project}}}
+\resumeItemListStart
+\resumeItem{Engineered a context-aware Chrome Extension integrating the \textbf{Gemini API} to analyze musical metadata and generate dynamic, mood-aligned voiceovers (Intro/Outro) in real-time.}
+\resumeItem{Refactored the \textbf{TypeScript} architecture to centralize audio state management, reducing code redundancy by 40\% and ensuring seamless synchronization between TTS playback and media events.}
+\resumeItemListEnd
+\vspace{-1.4mm}
+\resumeProjectHeading
+{\href{https://github.com/Darth-InVader15/syncedstream}{\textbf{SyncedStream: Video Conferencing Platform}} $|$ \emph{Next.js, TypeScript, Stream SDK, Clerk}}
+{\footnotesize \href{https://github.com/Darth-InVader15/syncedstream}{\text{View Project}}}
+\resumeItemListStart
+\resumeItem{Developed a scalable video conferencing application using \textbf{Next.js} and \textbf{Stream SDK}, enabling low-latency audio/video communication, screen sharing, and recording capabilities.}
+\resumeItem{Implemented secure identity management via \textbf{Clerk} and responsive UI with \textbf{Tailwind CSS}, optimizing room orchestration.}
+\resumeItemListEnd
+\vspace{-1.4mm}
+\resumeProjectHeading
+{\href{https://github.com/Darth-InVader15/visualize_x}{\textbf{VisualizeX: Data Visualisation Dashboard}} $|$ \emph{MERN, Chart.js, Leaflet, GeoCoder}}
+{\footnotesize \href{https://github.com/Darth-InVader15/visualize_x}{\text{View Project}}}
+\resumeItemListStart
+\resumeItem{Built an interactive dashboard using the \textbf{MERN Stack}, using \textbf{Chart.js} to visualize complex KPI metrics from large-scale datasets.}
+\resumeItem{Integrated \textbf{Leaflet.js} and \textbf{GeoCoder} for geospatial data rendering, enabling heat-map visualization of user demographics to drive location-based business insights.}
+\resumeItemListEnd
+\vspace{-1.4mm}
+\resumeSubHeadingListEnd
+\vspace{-4mm}
+
+%-----------ACHIEVEMENTS (USES TIGHT LIST)-----------
+\section{Achievements}
+\resumeAchievementListStart
+    \resumeItem{Successfully led multiple early-stage projects and delivered high-quality POCs, earning an early promotion at \textbf{EY Parthenon}.}
+    \resumeItem{\textbf{5 Stars} on \textit{HackerRank}; \textbf{4 Stars} on \textit{CodeChef} and \textbf{Top 16\%} on \textit{Leetcode}}
+    \resumeItem{Finalist in \textbf{Smart India Hackathon (SIH) 2024}, competing against 50,000+ entrants nationwide }
+    \resumeItem{Qualified \textbf{Flipkart Grid 5.0} among 4 lakh participants. }
+    \resumeItem{Cleared \textbf{JEE Main \& Advanced 2021}, achieving a rank in the top \textbf{1.5\%} among \textbf{1.2 million} candidates.}
+\resumeAchievementListEnd
+
+\end{document}
